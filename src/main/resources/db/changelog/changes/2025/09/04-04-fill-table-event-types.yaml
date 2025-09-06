@@ -1,0 +1,36 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1756489754937-1
+      author: brodep (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - insert:
+            tableName: event_types
+            columns:
+              - column:
+                  name: topic_name
+                  value: "events-resource-info-requested"
+        - insert:
+            tableName: event_types
+            columns:
+              - column:
+                  name: topic_name
+                  value: "events-directory-resources-info-requested"
+        - insert:
+            tableName: event_types
+            columns:
+              - column:
+                  name: topic_name
+                  value: "events-resource-deleted"
+        - insert:
+            tableName: event_types
+            columns:
+              - column:
+                  name: topic_name
+                  value: "events-resource-uploaded"
+        - insert:
+            tableName: event_types
+            columns:
+              - column:
+                  name: topic_name
+                  value: "events-resource-downloaded"

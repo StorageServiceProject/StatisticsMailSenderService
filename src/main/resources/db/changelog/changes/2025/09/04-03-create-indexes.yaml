@@ -1,0 +1,12 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1756489754936-1
+      author: brodep (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createIndex:
+            indexName: idx_events_created_at
+            tableName: events
+            columns:
+              - column:
+                  name: created_at

@@ -1,0 +1,20 @@
+spring:
+  config:
+    import: optional:file:.env[.properties]
+  liquibase:
+    enabled: true
+    change-log: classpath:/db/changelog/db.changelog-master.yaml
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5433/postgres}
+    username: ${POSTGRES_USER}
+    password: ${POSTGRES_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  kafka:
+    bootstrap-servers: ${KAFKA_SERVER:localhost:9092}
+mail-jet:
+    MJ_APIKEY_PUBLIC: ${MJ_APIKEY_PUBLIC}
+    MJ_APIKEY_PRIVATE: ${MJ_APIKEY_PRIVATE}
+    CONTACT_LIST: ${CONTACT_LIST}

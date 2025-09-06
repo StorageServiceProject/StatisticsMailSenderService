@@ -1,0 +1,23 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1756489754939-1
+      author: brodep (generated)
+      objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  autoIncrement: true
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: pk_event_types
+                  name: id
+                  type: BIGINT
+              - column:
+                  constraints:
+                    unique: true
+                    nullable: false
+                  name: topic_name
+                  type: VARCHAR(255)
+            tableName: event_types
